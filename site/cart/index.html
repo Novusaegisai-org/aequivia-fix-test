@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen Supply — Your cart</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img class="logo" src="/logo.svg" width="32" height="32"></a>
+    <nav aria-label="Main"><a href="/">Home</a> <a href="/cart/">Cart</a></nav>
+  </header>
+  <main>
+    <h1>Your cart</h1>
+    <ul class="items">
+      <li>
+        <span class="name">Arc desk lamp</span>
+        <span class="price">£89.00</span>
+        <button class="remove" type="button"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2"/></svg></button>
+      </li>
+    </ul>
+    <form action="/cart/" method="get">
+      <label for="code">Discount code</label>
+      <input id="code" name="code" type="text" autocomplete="off">
+      <button type="submit">Apply</button>
+    </form>
+    <p><a class="checkout" href="/">Continue shopping</a></p>
+  </main>
+  <footer><p>Lumen Supply is a fictional shop.</p></footer>
+</body>
+</html>

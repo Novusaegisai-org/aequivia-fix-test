@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #1a1a1a; background: #fff; line-height: 1.5; }
+header { display: flex; gap: 1.5rem; align-items: center; padding: 1rem 2rem; border-bottom: 1px solid #ddd; }
+.brand { font-weight: 700; color: #1a1a1a; text-decoration: none; }
+nav a { margin-right: 1rem; color: #0b57d0; }
+main { padding: 2rem; max-width: 40rem; }
+.items { list-style: none; padding: 0; }
+.items li { display: flex; gap: 1rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid #eee; }
+.remove { background: none; border: 1px solid #767676; border-radius: 4px; padding: .25rem; cursor: pointer; color: #1a1a1a; }
+form { margin: 1.5rem 0; display: flex; gap: .5rem; align-items: center; }
+footer { padding: 1rem 2rem; border-top: 1px solid #ddd; color: #4a4a4a; }
