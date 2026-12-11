@@ -1,0 +1,5 @@
+# Netlify: the site is static, in site/. No build step. main is the live site;
+# every pull request gets a public deploy preview at the same paths.
+[build]
+  publish = "site"
+  command = ""
